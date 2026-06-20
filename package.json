@@ -1,9 +1,8 @@
 {
-  "name": "bns-profile-registry-tests",
+  "name": "@cryptoflops/bns-profile-registry",
   "version": "1.0.0",
   "description": "Run unit tests on this project.",
   "type": "module",
-  "private": true,
   "scripts": {
     "test": "vitest run",
     "test:report": "vitest run -- --coverage --costs",
@@ -18,5 +17,8 @@
     "chokidar-cli": "^3.0.0",
     "vitest": "^4.0.7",
     "vitest-environment-clarinet": "^3.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
